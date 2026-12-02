@@ -8,7 +8,7 @@ I am currently pursuing a Bachelor's degree in Computer Science at the National 
 
 ### Find me online
 
-<a href="https://www.youtube.com/@NicolasOtagalliDev">
+<a href="https://www.youtube.com/@NicoTechLab">
   <img src="https://img.shields.io/badge/YouTube-%23FF0000.svg?style=for-the-badge&logo=YouTube&logoColor=white">
 </a>
 
